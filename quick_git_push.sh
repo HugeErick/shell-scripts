@@ -17,5 +17,7 @@ fi
 git add .
 git commit -m "$1"
 
+printf 'protocol=https\nhost=github.com\nusername=x-token\npassword=%s\n\n' \ "$poor_obfuscation" | git credential approve
+
 # the following asks for two args where the first one can be whatever and the second one is poor_obfuscation
 git push
